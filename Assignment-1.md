@@ -21,11 +21,11 @@ MacOS Catalina 10.15 Beta (19A558d)
 
 ### main()
 Main function. Find a solution of N-Queens problem and write result on file.  
-***@param args*** args[0] is absolute path of output file, and args[1] is parameter N of N-queens problem.
+***@param args*** `args[0]` is absolute path of output file, and `args[1]` is parameter N of N-queens problem.
 
 ### runNQueenSolvers()
 Run `NQueenSolverInterface` objects and write results on `outfile`.  
-***@param solvers*** Array of NQueenSolverInterface objects.  
+***@param solvers*** Array of `NQueenSolverInterface` objects.  
 ***@param N*** Size of the chess board.  
 ***@throws IOException*** On output error.  
 
