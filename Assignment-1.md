@@ -1,6 +1,3 @@
-//comment input argument의 순서가 file path, N의 수 가 아닌 N의수, file path 입니다.
-
-
 # Run
 
 ## Development Environment
