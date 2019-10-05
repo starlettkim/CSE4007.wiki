@@ -18,8 +18,15 @@ MacOS Catalina 10.15 Beta (19A582a)
 # Implementation
 
 ## Assignment2
+```java
+public class Assignment2
+```
 Solves Assignment2
+
 ### main()
+```java
+public static void main(String[] args)
+```
 Main function. Find a solution of N-Queens problem and write result on file.  
 ***@param args*** `args[0]` is parameter N of N-queens problem, and `args[1]` is absolute path of output file.
 
@@ -53,6 +60,6 @@ private float getLoss(NQueenState state)
 ```
 Get loss of the state.  
 This version of implementation uses naive implementation,
-which is counting the number of violations of N-queens rule.
-***@param state*** The board state.
-***@return*** Loss of `state`.
+which is counting the number of violations of N-queens rule.  
+***@param state*** The board state.  
+***@return*** Loss of `state`.  
