@@ -31,6 +31,9 @@ Main function. Find a solution of N-Queens problem and write result on file.
 ***@param args*** `args[0]` is parameter N of N-queens problem, and `args[1]` is absolute path of output file.
 
 ## NQueenState
+```java
+class NQueenState
+```
 Represents a board state of N-Queens problem.
 
 ## NQueenSolver
@@ -63,3 +66,24 @@ This version of implementation uses naive implementation,
 which is counting the number of violations of N-queens rule.  
 ***@param state*** The board state.  
 ***@return*** Loss of `state`.  
+
+# Result
+```zsh
+➜  assignment2 git:(master) ✗ java -cp out Assignment2 11 . && cat result11.txt
+> Hill Climbing
+Location: 10 4 6 3 0 7 1 8 5 2 9
+Elapsed time: 0.215s
+
+➜  assignment2 git:(master) ✗ java -cp out Assignment2 11 . && cat result11.txt
+> Hill Climbing
+Location: 2 7 1 3 0 8 10 5 9 6 4
+Elapsed time: 0.121s
+
+➜  assignment2 git:(master) ✗ java -cp out Assignment2 11 . && cat result11.txt
+> Hill Climbing
+Location: 6 9 1 4 0 8 3 7 10 2 5
+Elapsed time: 0.189s
+```
+- Because of its random behavior, results were different for each run. 
+- Hill climbing method can find solution much faster than BFS, DFS.
+- As `N` increases, number of restarts increased exponentially. It means there are many local minima.
